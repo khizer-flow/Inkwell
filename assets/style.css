@@ -1,0 +1,132 @@
+/* Global Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+html,
+body,
+[class*="css"] {
+    font-family: 'Inter', sans-serif;
+    color: #e0e0e0;
+}
+
+/* Base Theme - Dark Charcoal */
+.stApp {
+    background-color: #0E1117;
+    background-image: radial-gradient(circle at 15% 50%, rgba(125, 60, 152, 0.08), transparent 25%), radial-gradient(circle at 85% 30%, rgba(0, 229, 255, 0.08), transparent 25%);
+}
+
+/* Hide Streamlit Header & Footer */
+header[data-testid="stHeader"] {
+    display: none;
+}
+
+footer {
+    display: none;
+}
+
+#MainMenu {
+    visibility: hidden;
+}
+
+/* Glassmorphism Card Style */
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Button Styling (Primary) - Neon Purple & Cyan Accents */
+div.stButton>button:first-child {
+    background: linear-gradient(135deg, #7D3C98 0%, #00E5FF 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 0.6rem 1.4rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 229, 255, 0.2);
+}
+
+div.stButton>button:first-child:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(0, 229, 255, 0.4);
+}
+
+/* Secondary Button / Download Button */
+div.stDownloadButton>button:first-child {
+    background: transparent;
+    color: #00E5FF;
+    border: 1px solid rgba(0, 229, 255, 0.5);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+div.stDownloadButton>button:first-child:hover {
+    background: rgba(0, 229, 255, 0.1);
+    border-color: #00E5FF;
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.2);
+}
+
+/* Titles and Headings */
+h1 {
+    font-weight: 700 !important;
+    letter-spacing: -1px;
+}
+
+h2,
+h3 {
+    font-weight: 600 !important;
+}
+
+/* Link Styling */
+a {
+    color: #00E5FF !important;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #7D3C98 !important;
+}
+
+/* Input Fields & Sidebar */
+.stTextInput>div>div>input,
+.stTextArea>div>div>textarea,
+.stNumberInput>div>div>input,
+.stSelectbox>div>div {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.stTextInput>div>div>input:focus,
+.stTextArea>div>div>textarea:focus {
+    border-color: #7D3C98;
+    box-shadow: 0 0 0 1px #7D3C98;
+}
+
+/* Expander Styling */
+.streamlit-expanderHeader {
+    background-color: rgba(255, 255, 255, 0.03) !important;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    color: #e0e0e0 !important;
+}
+
+/* Sidebar Styling */
+section[data-testid="stSidebar"] {
+    background-color: #11141a;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
